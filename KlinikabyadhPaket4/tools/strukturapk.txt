@@ -1,0 +1,7 @@
+klinikabyadhpaket4/
+├── index.php, koneksi.php, composer.json, buatuser.php
+├── tools/strukturdb.sql
+├── src/Models/ dan src/Controllers/
+├── views/ (Landing, Auth, Dashboard, CRUD, laporan)
+├── assets/images/ (user, pasien, dokter, obat)
+└── vendor/ (dibuat Composer)
