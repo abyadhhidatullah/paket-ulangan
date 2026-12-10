@@ -1,0 +1,10 @@
+{
+    "name": "klinik/abyadh-paket4",
+    "description": "Aplikasi KlinikAbyadh Paket 4 - PHP Native OOP",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
